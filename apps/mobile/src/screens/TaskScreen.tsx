@@ -658,8 +658,8 @@ function buildTaskRows({
   currentInstruction: string;
   recentSessions: TaskSessionDetail[];
   recentThreads: RealtimeThreadSummary[];
-  session?: TaskSessionDetail;
-  thread?: RealtimeThreadSummary;
+  session: TaskSessionDetail | undefined;
+  thread: RealtimeThreadSummary | undefined;
 }): TaskRow[] {
   const rows: TaskRow[] = [];
   const seen = new Set<string>();
