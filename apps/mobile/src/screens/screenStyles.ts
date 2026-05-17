@@ -13,9 +13,10 @@ export function useScreenStyles() {
     () =>
       StyleSheet.create({
         actionGrid: {
+          alignItems: "stretch",
           flexDirection: isWide ? "row" : "column",
           flexWrap: "wrap",
-          gap: 10
+          gap: 8
         },
         actionsRow: {
           alignItems: "center",
@@ -30,27 +31,27 @@ export function useScreenStyles() {
         },
         cardTitle: {
           color: theme.colors.text,
-          fontSize: 17,
+          fontSize: 16,
           fontWeight: "800",
-          lineHeight: 23
+          lineHeight: 22
         },
         centeredContainer: {
           alignSelf: "center",
           backgroundColor: theme.colors.background,
           flex: 1,
-          gap: theme.spacing.lg,
+          gap: theme.spacing.md,
           justifyContent: "center",
           maxWidth,
           paddingBottom: 32,
           paddingHorizontal: horizontalPadding,
-          paddingTop: 24,
+          paddingTop: 20,
           width: "100%"
         },
         container: {
           alignSelf: "center",
           backgroundColor: theme.colors.background,
           flex: 1,
-          gap: theme.spacing.lg,
+          gap: theme.spacing.md,
           maxWidth,
           paddingBottom: 32,
           paddingHorizontal: horizontalPadding,
@@ -70,7 +71,7 @@ export function useScreenStyles() {
           textTransform: "uppercase"
         },
         header: {
-          gap: 8
+          gap: 7
         },
         heroCard: {
           gap: 14,
@@ -125,7 +126,7 @@ export function useScreenStyles() {
           alignSelf: "center",
           backgroundColor: theme.colors.background,
           flexGrow: 1,
-          gap: theme.spacing.lg,
+          gap: theme.spacing.md,
           maxWidth,
           paddingBottom: 32,
           paddingHorizontal: horizontalPadding,
@@ -183,8 +184,8 @@ export function useScreenStyles() {
         },
         subtitle: {
           color: theme.colors.muted,
-          fontSize: 15,
-          lineHeight: 22
+          fontSize: 14,
+          lineHeight: 20
         },
         text: {
           color: theme.colors.text,
@@ -198,10 +199,10 @@ export function useScreenStyles() {
         },
         title: {
           color: theme.colors.text,
-          fontSize: isWide ? 34 : theme.typography.title,
+          fontSize: isWide ? 32 : 28,
           fontWeight: "900",
           letterSpacing: 0,
-          lineHeight: isWide ? 40 : 36
+          lineHeight: isWide ? 38 : 33
         }
       }),
     [horizontalPadding, isWide, maxWidth, theme]

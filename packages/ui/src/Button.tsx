@@ -72,12 +72,14 @@ export function Button({
 const styles = StyleSheet.create({
   button: {
     alignItems: "center",
+    alignSelf: "stretch",
     borderWidth: 1,
     flexDirection: "row",
     gap: 8,
     justifyContent: "center",
-    minHeight: 46,
-    paddingHorizontal: 16
+    minHeight: 42,
+    minWidth: 0,
+    paddingHorizontal: 14
   },
   disabled: {
     opacity: 0.5
@@ -86,7 +88,7 @@ const styles = StyleSheet.create({
     opacity: 0.85
   },
   text: {
-    fontSize: 16,
+    fontSize: 15,
     fontWeight: "700"
   }
 });

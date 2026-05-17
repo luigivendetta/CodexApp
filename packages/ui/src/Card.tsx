@@ -32,7 +32,7 @@ export function Card({ children, style }: CardProps) {
 const styles = StyleSheet.create({
   card: {
     borderWidth: 1,
-    gap: 12,
-    padding: 16
+    gap: 10,
+    padding: 14
   }
 });
