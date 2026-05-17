@@ -1,0 +1,16 @@
+node_modules/
+dist/
+build/
+coverage/
+.turbo/
+.expo/
+.expo-home/
+.env
+.env.*
+!.env.example
+*.log
+.DS_Store
+apps/mobile/.expo/
+apps/mobile/ios/Pods/
+apps/mobile/android/.gradle/
+apps/desktop-bridge/.agentdock/

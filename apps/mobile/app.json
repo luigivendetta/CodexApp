@@ -1,0 +1,30 @@
+{
+  "expo": {
+    "name": "AgentDock Mobile",
+    "slug": "agentdock-mobile",
+    "version": "0.1.0",
+    "orientation": "portrait",
+    "scheme": "agentdock",
+    "userInterfaceStyle": "automatic",
+    "ios": {
+      "bundleIdentifier": "com.agentdock.mobile",
+      "infoPlist": {
+        "NSCameraUsageDescription": "Used only to pair your phone with your desktop bridge."
+      }
+    },
+    "android": {
+      "package": "com.agentdock.mobile",
+      "permissions": ["CAMERA", "POST_NOTIFICATIONS"]
+    },
+    "plugins": [
+      "expo-secure-store",
+      "expo-notifications",
+      [
+        "expo-camera",
+        {
+          "cameraPermission": "Used only to pair your phone with your desktop bridge."
+        }
+      ]
+    ]
+  }
+}

@@ -1,0 +1,17 @@
+name: Mobile Build
+
+on:
+  workflow_dispatch:
+
+jobs:
+  expo-export:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+      - run: npm install
+      - run: npm --workspace @agentdock/mobile run typecheck
+      - run: npm --workspace @agentdock/mobile run build
